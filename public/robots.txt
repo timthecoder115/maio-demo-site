@@ -1,2 +1,7 @@
 User-agent: *
 Disallow: /private
+
+User-agent: GPTBot
+Allow: /
+User-agent: ClaudeBot
+Allow: /
