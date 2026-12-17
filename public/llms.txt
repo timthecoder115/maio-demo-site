@@ -1,3 +1,7 @@
 # Sample Co
 
 > Payroll and tax services for growing teams.
+
+## Services
+- Payroll
+- Tax filing
